@@ -15,14 +15,14 @@ Scaena connects directly with your Simkl account using modern Simkl AUTH V2 (OAu
 ### 🔁 Simkl Rewatch Tracking (Pro)
 Track multiple rewatches for your favorite TV shows, movies, and anime without losing or overwriting your original watch history. Scaena manages isolated rewatch sessions, tracks rewatch progress per session, and syncs seamlessly with Simkl Pro & VIP accounts.
 
-### 📑 Custom Lists (Scaena Pro & Simkl Beta)
+### 📑 Custom Lists (Free & Simkl Beta)
 Organize your cinema and television experience your way with Custom Lists:
-- **Scaena Custom Lists (Pro)**: Create, curate, and reorder personal custom lists for any theme, marathon, or mood with seamless iCloud synchronization across your Apple devices, or convert local lists to Simkl lists.
-- **Simkl Custom Lists (Beta)**: Full 2-way Simkl custom list sync—create, edit, delete, favorite, reorder (`user_position`), add private notes and tags, manage collaborators, and convert local iCloud lists to Simkl (requires an active Simkl Pro or VIP subscription).
+- **Scaena Custom Lists (Free)**: Create, curate, and reorder personal custom lists for any theme, marathon, or mood with seamless iCloud synchronization across your Apple devices.
+- **Simkl Custom Lists (Beta, Pro)**: Full 2-way Simkl custom list sync—create, edit, delete, favorite, reorder (`user_position`), add private notes and tags, manage collaborators, and convert local iCloud lists to Simkl (requires Scaena Pro and an active Simkl Pro or VIP subscription).
 
-### 📸 List Snapshots & Web Sharing (Free & Pro)
+### 📸 List Snapshots & Web Sharing (Free)
 Share your curated cinema, television, and anime collections with anyone as standalone, responsive web pages:
-- **One-Tap Web Links**: Export full watchlists (Aired/Released, Upcoming, or All), default status lists (Watching, Plan to Watch, Completed, etc.), or personal custom lists (requires Scaena Pro) to interactive web links (`caldwellappsco.com/list/...`).
+- **One-Tap Web Links**: Export full watchlists (Aired/Released, Upcoming, or All), default status lists (Watching, Plan to Watch, Completed, etc.), or personal custom lists to interactive web links (`caldwellappsco.com/list/...`).
 - **Interactive Web Viewer & App Import**: Friends and followers can view your lists in any mobile or desktop browser, search and filter items, or tap **Open in Scaena** to import titles directly into their own watchlist or custom lists.
 - **Immutable Snapshots**: Whenever a list is shared, Scaena records an immutable snapshot saved under **Settings → List Snapshots**, preserving the list title, category, item counts, artwork previews, and full payload.
 - **CloudKit Instant Revocation**: Revoke any published link with a single tap. Scaena flags the snapshot in Apple's CloudKit Public Database, instantly blocking web viewers from accessing the content. You can un-revoke at any time to restore access.
@@ -74,16 +74,14 @@ Scaena is fully localized into 22 global languages: English, Spanish, Chinese (S
 
 Unlock the full power of Scaena with **Scaena Pro**:
 
-1. **Scaena Custom Lists**: Create, curate, and organize personal custom lists with iCloud backup and sync, plus custom list snapshot web sharing.
-2. **Unlimited Watchlist Items**: Expand beyond the 20-item free tier limit to track your entire media library without restrictions.
-3. **Custom Notifications**: Set per-title alert times and custom day offsets (-7 to +3 days) for TV shows, movies, and anime.
-4. **Automatic Simkl Synchronization**: Instant, continuous synchronization of watch history, ratings, and rewatch progress across all devices.
-5. **Simkl Rewatch Tracking**: Track multiple isolated rewatch sessions per title without losing or overwriting your original watch history.
-6. **Home Screen Widgets**: Access your Watchlist, Calendar, and Custom Lists directly from your iOS and iPadOS Home Screen.
-7. **HD Episode Backdrops**: Enjoy high-resolution widescreen TVDB episode graphics across calendar and detail views.
-8. **Custom Themes & Accent Colors**: Unlock premium color schemes (Neon, Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, Plum) and custom accent color pickers.
-9. **Custom App Icons**: Personalize your home screen with custom System, Light, Dark, and accent app icons.
-10. **Detail Module Reordering**: Customize and drag to reorder detail sheet sections for TV show, movie, and anime detail views.
+1. **Unlimited Watchlist Items**: Expand beyond the 20-item free tier limit to track your entire media library without restrictions.
+2. **Custom Notifications**: Set per-title alert times and custom day offsets (-7 to +3 days) for TV shows, movies, and anime.
+3. **Automatic Simkl Synchronization & Custom Lists**: Instant, continuous synchronization of watch history, ratings, rewatch progress, and 2-way Simkl custom lists (Beta, requires Simkl Pro/VIP) across all devices.
+4. **Simkl Rewatch Tracking**: Track multiple isolated rewatch sessions per title without losing or overwriting your original watch history.
+5. **Home Screen Widgets**: Access your Watchlist, Calendar, and Custom Lists directly from your iOS and iPadOS Home Screen.
+6. **Custom Themes & Accent Colors**: Unlock premium color schemes (Neon, Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, Plum) and custom accent color pickers.
+7. **Custom App Icons**: Personalize your home screen with custom System, Light, Dark, and accent app icons.
+8. **Detail Module Reordering**: Customize and drag to reorder detail sheet sections for TV show, movie, and anime detail views.
 
 ---
 

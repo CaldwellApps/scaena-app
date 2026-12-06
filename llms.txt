@@ -22,8 +22,8 @@ Scaena (pronounced "SEE-nuh") combines native Apple design aesthetics with Simkl
 - **macOS Note**: Not officially supported or optimized for macOS.
 
 ## Pricing Tiers
-- **Free**: Core media tracking, up to 20 watchlist items, global recommendations, fixed-time release alerts, native spoiler protection, watchlist and default list snapshot sharing with CloudKit revocation, local watch totals & TV/movie/anime media breakdown.
-- **Scaena Pro**: Unlimited watchlist items, 2-way Simkl synchronization, Simkl rewatch tracking, Watch Stats & Insights (365-day heatmap, viewing streaks, library health, weekday rhythm, rating charts, decades, top networks, Hall of Fame, Simkl watch-time metrics), Home Screen widgets, HD episode backdrops, custom themes & app icons, custom notifications, custom lists iCloud sync, 2-way Simkl custom lists (Beta, requires Simkl Pro/VIP), and custom list snapshot sharing.
+- **Free**: Core media tracking, up to 20 watchlist items, Scaena custom lists with iCloud sync, full List Snapshots & web sharing (watchlists, default lists, and custom lists) with CloudKit revocation, global recommendations, fixed-time & air-time release alerts, native spoiler protection, local watch totals & TV/movie/anime media breakdown.
+- **Scaena Pro**: Unlimited watchlist items, 2-way Simkl synchronization, Simkl rewatch tracking, 2-way Simkl custom lists (Beta, requires Simkl Pro/VIP), Watch Stats & Insights (365-day heatmap, viewing streaks, library health, weekday rhythm, rating charts, decades, top networks, Hall of Fame, Simkl watch-time metrics), Home Screen widgets, custom themes & app icons, detail module reordering, and custom per-title notifications.
   - Subscriptions: $1.99/month, $12.99/year (7-day free trial).
   - Lifetime: $34.99 one-time purchase.
   - Supports Family Sharing.
