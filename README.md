@@ -9,11 +9,16 @@ Scaena (pronounced SEE-nuh) is a modern Swift app for iOS and iPadOS. Track your
 ## Key Features
 
 ### 🔌 Seamless Simkl Integration & AUTH V2 (Pro)
-Scaena connects directly with your Simkl account using modern Simkl AUTH V2 (OAuth with PKCE) to automatically import and synchronize your entire watch history, watchlist progress, and ratings. Linking your Simkl account enables real-time synchronization so your progress updates are preserved across all your devices and services.
+Scaena connects directly with your Simkl account using modern Simkl AUTH V2 (OAuth with PKCE) to automatically import and synchronize your entire watch history, watchlist progress, ratings, personal memos (**My Memo**), and editable watched/added-on dates (including unknown watch dates). Linking your Simkl account enables real-time synchronization so your progress updates are preserved across all your devices and services.
 > **Note:** Simkl plans to deprecate legacy AUTH V1 around April 2027. Scaena supports seamless in-app migration to AUTH V2 via Settings → Simkl Account.
 
 ### 🔁 Simkl Rewatch Tracking (Pro)
 Track multiple rewatches for your favorite TV shows, movies, and anime without losing or overwriting your original watch history. Scaena manages isolated rewatch sessions, tracks rewatch progress per session, and syncs seamlessly with Simkl Pro & VIP accounts.
+
+### 📊 Watch Stats & Insights (Free & Pro)
+Gain deep clarity into your watching habits and entertainment library:
+- **Free**: Inspect total episodes watched, movies completed, TV/movie/anime media proportions, your glanceable summary metrics card right on the Home tab, and a shareable **Overview** PNG stats card.
+- **Pro**: Unlock comprehensive analytics including a 365-day watch activity heatmap, viewing streaks, library health and backlog audits, weekday rhythm charts, rating distribution histograms, decade and era timelines, top TV network breakdowns, Hall of Fame podiums, Simkl minute-by-minute lifetime watch time with unreleased backlog calculations, and shareable PNG cards for every Pro insight.
 
 ### 📑 Custom Lists (Free & Simkl Beta)
 Organize your cinema and television experience your way with Custom Lists:
@@ -28,6 +33,13 @@ Share your curated cinema, television, and anime collections with anyone as stan
 - **CloudKit Instant Revocation**: Revoke any published link with a single tap. Scaena flags the snapshot in Apple's CloudKit Public Database, instantly blocking web viewers from accessing the content. You can un-revoke at any time to restore access.
 - **Recently Deleted Retention**: Soft-delete snapshots with a 30-day trash retention window before permanent removal.
 
+### 📦 Import, Export & Backup (Free)
+Move or back up your entire library anytime under **Settings → Data & Backup**:
+- **Full JSON & CSV Exports**: Export complete JSON backups (watchlist, watched episodes, rewatch sessions, custom lists, and settings) or Summary & Detailed CSV spreadsheets with standard IMDb, TMDB, TVDB, and Simkl IDs.
+- **Multi-Tracker Import**: Import directly from **Scaena**, **Simkl**, **Trakt**, **Letterboxd**, **IMDb**, **MDBList**, **WeTrakr**, **Serializd**, and **Generic CSV** with auto-detection, resumable background progress, Import History, and a manual resolver for unmatched titles.
+- **Pre-Restore Safety Snapshots**: Automatic pre-restore safety snapshots with one-tap rollback protect your library before any restore or bulk import.
+- **Simkl Batch Upload (Pro)**: Connected Scaena Pro + Simkl accounts can automatically upload imported third-party libraries to Simkl in 50-item batches.
+
 ### 📺 Smart Watchlist Tracking
 Organize all your television series, movies, and anime in unified lists. Keep track of what season and episode you're currently on, group by network with collapsible sections and custom Network Order (Most Shows, Most Episodes, Name A–Z), rate your favorite media, and manage what to watch next.
 
@@ -40,7 +52,7 @@ Discover what to watch next tailored to your taste:
 - **Pro**: Connect your Simkl account (requires Simkl Pro/VIP subscription) to unlock personalized recommendations tailored specifically to your watch history and taste profile.
 
 ### 📅 Release & Airing Calendars
-Never miss an episode release again. Scaena features an interactive calendar detailing release dates and exact air times for your tracked shows and upcoming movies, customized to your local timezone.
+Never miss an episode release again. Scaena features an interactive calendar detailing upcoming release dates and exact air times for your tracked shows and movies, plus a 12-month **Past Calendar** archive—all customized to your local timezone.
 
 ### 🔔 Flexible Push Notifications (Free & Pro)
 Never miss an episode release again:
@@ -53,13 +65,14 @@ Protect yourself from plot details before you watch. Included for all users on b
 - Completely hides episode synopses behind an interactive reveal banner until you mark the episode as watched.
 
 ### 🎨 Custom Layouts and Theming (Pro)
-Tailor Scaena to match your personal style. Scaena Pro unlocks premium visual themes (Light, Dark, Dark Grey, Dark Blue) and a custom accent color picker, along with customizable layout presets (Standard Cards and high-density Compact Cards).
+Tailor Scaena to match your personal style. Scaena Pro unlocks premium visual themes (Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, and Plum alongside Free System, Charcoal Green, Light, and Dark themes), custom background, card, and accent color pickers with live WCAG contrast guardrails, and customizable layout presets (Standard Cards and high-density Compact Cards).
 
-### 📱 Home Screen Widgets (Pro)
-Keep your watchlist progress and airing schedules right on your home screen. Scaena supports three customizable widgets in Small, Medium, and Large sizes:
-- **Watchlist**: Track next episode details and release statuses.
-- **Calendar**: View daily airing schedules and release times.
-- **Custom Lists**: Display items from your custom categories (e.g. Plan to Watch, On Hold).
+### 📱 Home Screen Widgets (Pro) & iOS 18 Controls (Free)
+Keep your watchlist progress and airing schedules right on your home screen. Scaena Pro supports customizable Home Screen widgets in Small, Medium, and Large sizes, alongside free iOS 18 Control Center & Lock Screen quick-launch buttons:
+- **Watchlist (Pro)**: Track next episode details and release statuses.
+- **Calendar (Pro)**: View daily airing schedules and release times.
+- **Custom Lists (Pro)**: Display items from your custom categories (e.g. Plan to Watch, On Hold).
+- **Controls (Free)**: Launch directly into your Watchlist, Calendar, or Explore tabs via Lock Screen and Control Center buttons.
 All widgets support premium glassmorphic styling and auto-refresh in real-time.
 
 ### 🔄 Multi-Device iCloud Sync
@@ -75,13 +88,14 @@ Scaena is fully localized into 22 global languages: English, Spanish, Chinese (S
 Unlock the full power of Scaena with **Scaena Pro**:
 
 1. **Unlimited Watchlist Items**: Expand beyond the 20-item free tier limit to track your entire media library without restrictions.
-2. **Custom Notifications**: Set per-title alert times and custom day offsets (-7 to +3 days) for TV shows, movies, and anime.
-3. **Automatic Simkl Synchronization & Custom Lists**: Instant, continuous synchronization of watch history, ratings, rewatch progress, and 2-way Simkl custom lists (Beta, requires Simkl Pro/VIP) across all devices.
-4. **Simkl Rewatch Tracking**: Track multiple isolated rewatch sessions per title without losing or overwriting your original watch history.
-5. **Home Screen Widgets**: Access your Watchlist, Calendar, and Custom Lists directly from your iOS and iPadOS Home Screen.
-6. **Custom Themes & Accent Colors**: Unlock premium color schemes (Neon, Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, Plum) and custom accent color pickers.
-7. **Custom App Icons**: Personalize your home screen with custom System, Light, Dark, and accent app icons.
-8. **Detail Module Reordering**: Customize and drag to reorder detail sheet sections for TV show, movie, and anime detail views.
+2. **Watch Stats & Insights**: Unlock 365-day activity heatmaps, viewing streaks, library health audits, weekday rhythms, rating distributions, decades, top networks, Hall of Fame, and Simkl watch-time metrics.
+3. **Custom Notifications**: Set per-title alert times and custom day offsets (-7 to +3 days) for TV shows, movies, and anime.
+4. **Automatic Simkl Synchronization & Custom Lists**: Instant, continuous synchronization of watch history, ratings, personal memos, editable dates, rewatch progress, batch upload for third-party imports, and 2-way Simkl custom lists (Beta, requires Simkl Pro/VIP) across all devices.
+5. **Simkl Rewatch Tracking**: Track multiple isolated rewatch sessions per title without losing or overwriting your original watch history.
+6. **Home Screen Widgets**: Access your Watchlist, Calendar, and Custom Lists directly from your iOS and iPadOS Home Screen.
+7. **Custom Themes, Backgrounds & Accent Colors**: Unlock 5 premium color schemes (Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, Plum) plus custom background, card, and accent color pickers with WCAG contrast guardrails.
+8. **Custom App Icons**: Personalize your home screen with custom System, Light, Dark, and accent app icons.
+9. **Detail Module Reordering**: Customize and drag to reorder detail sheet sections for TV show, movie, and anime detail views.
 
 ---
 
@@ -104,5 +118,8 @@ We believe your watch history belongs to you. Scaena operates under a strict pri
 ## Support & Feedback
 
 We'd love to hear from you! If you have any questions, encounter a bug, or want to suggest a new feature:
+- **GitHub Issues**: [caldwellapps/scaena-app/issues](https://github.com/caldwellapps/scaena-app/issues)
+- **Reddit Community**: [r/ScaenaApp](https://www.reddit.com/r/ScaenaApp/)
+- **Bluesky**: [@scaenaapp.bsky.social](https://bsky.app/profile/scaenaapp.bsky.social)
 - **Email us**: [hello@caldwellappsco.com](mailto:hello@caldwellappsco.com)
 - **Visit the Help Desk**: [CaldwellApps Support & Documentation](https://caldwellappsco.com)
