@@ -5,13 +5,14 @@
 Scaena (pronounced "SEE-nuh") combines native Apple design aesthetics with Simkl synchronization, native spoiler protection, custom notifications, airing schedules, and widgets.
 
 ## Core Features
-- **Simkl 2-Way Synchronization (AUTH V2)**: Seamlessly syncs watchlists, ratings, and watch history using modern OAuth with PKCE.
+- **Simkl 2-Way Synchronization (AUTH V2)**: Seamlessly syncs watchlists, ratings, watch history, personal memos (My Memo), and editable watch/added dates (including unknown dates) using modern OAuth with PKCE.
 - **Rewatch Tracking**: Log and track isolated rewatch progress across multiple sessions per title without overwriting canonical watch history.
-- **Watch Stats & Insights**: Local episode/movie totals and TV/movie/anime media breakdowns (Free), plus a 365-day activity heatmap, watch streaks, library health, weekday rhythm, rating distribution, decades, top networks, Hall of Fame, and Simkl minute-by-minute watch time (Pro).
+- **Watch Stats & Insights**: Local episode/movie totals, TV/movie/anime media breakdowns, and a shareable overview PNG card (Free), plus a 365-day activity heatmap, watch streaks, library health, weekday rhythm, rating distribution, decades, top networks, Hall of Fame, Simkl minute-by-minute watch time, and shareable Pro insight cards (Pro).
 - **Native Spoiler Protection**: Hides episode descriptions behind spoiler alerts and replaces episode-specific thumbnails with season cover art until marked as watched.
-- **Release & Airing Calendars**: Real-time schedules customized to the user's local timezone, with custom notifications.
+- **Release & Airing Calendars**: Real-time upcoming schedules plus a 12-month Past Calendar archive customized to the user's local timezone, with custom notifications.
 - **Custom Lists**: Create, curate, and organize personal media lists synced via Apple iCloud, plus 2-way Simkl custom lists (Beta, requires Simkl Pro/VIP) with editing, favorites, private notes, tags, collaborators, and local-to-Simkl list conversion.
 - **List Snapshots & Web Sharing**: Export and share watchlists, default lists, and custom lists as interactive web pages. Automatically saves immutable snapshots under Settings → List Snapshots with CloudKit-backed instant revocation.
+- **Import, Export & Backup**: Export full JSON backups (watchlist, watched episodes, rewatch sessions, custom lists, settings) and Summary/Detailed CSV spreadsheets, or import from Scaena, Simkl, Trakt, Letterboxd, IMDb, MDBList, WeTrakr, Serializd, and Generic CSV with auto-detection, resumable background imports, unmatched title resolution, and pre-restore safety snapshots with rollback.
 - **Home Screen Widgets**: Small, medium, and large glassmorphic widgets for Watchlist progress, Calendar schedules, and Custom Lists.
 - **Localization**: Localized into 22 global languages.
 - **Privacy Architecture**: Operates on a local Core Data container and private Apple iCloud Key-Value store. No third-party tracking, analytics, or remote user data collection.
@@ -22,8 +23,8 @@ Scaena (pronounced "SEE-nuh") combines native Apple design aesthetics with Simkl
 - **macOS Note**: Not officially supported or optimized for macOS.
 
 ## Pricing Tiers
-- **Free**: Core media tracking, up to 20 watchlist items, Scaena custom lists with iCloud sync, full List Snapshots & web sharing (watchlists, default lists, and custom lists) with CloudKit revocation, global recommendations, fixed-time & air-time release alerts, native spoiler protection, local watch totals & TV/movie/anime media breakdown.
-- **Scaena Pro**: Unlimited watchlist items, 2-way Simkl synchronization, Simkl rewatch tracking, 2-way Simkl custom lists (Beta, requires Simkl Pro/VIP), Watch Stats & Insights (365-day heatmap, viewing streaks, library health, weekday rhythm, rating charts, decades, top networks, Hall of Fame, Simkl watch-time metrics), Home Screen widgets, custom themes & app icons, detail module reordering, and custom per-title notifications.
+- **Free**: Core media tracking, up to 20 watchlist items, Scaena custom lists with iCloud sync, full List Snapshots & web sharing (watchlists, default lists, and custom lists) with CloudKit revocation, data import/export/backup (JSON & CSV, multi-tracker import, pre-restore safety snapshots), 12-month Past & Upcoming calendars, global recommendations, fixed-time & air-time release alerts, native spoiler protection, local watch totals, TV/movie/anime media breakdown, and shareable overview stats card.
+- **Scaena Pro**: Unlimited watchlist items, 2-way Simkl synchronization (including memos, editable dates, and batch upload for third-party imports), Simkl rewatch tracking, 2-way Simkl custom lists (Beta, requires Simkl Pro/VIP), Watch Stats & Insights (365-day heatmap, viewing streaks, library health, weekday rhythm, rating charts, decades, top networks, Hall of Fame, Simkl watch-time metrics, shareable Pro insight cards), Home Screen widgets, custom themes, backgrounds, accents & app icons, detail module reordering, and custom per-title notifications.
   - Subscriptions: $1.99/month, $12.99/year (7-day free trial).
   - Lifetime: $34.99 one-time purchase.
   - Supports Family Sharing.

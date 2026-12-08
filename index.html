@@ -49,7 +49,8 @@
         "Simkl Multi-Session Rewatch Tracking",
         "Watch Stats & Insights (Activity Heatmap, Streaks & Hall of Fame)",
         "Interactive List Snapshots & Web Sharing",
-        "Release & Airing Calendars",
+        "Data Import, Export & Backup (Trakt, Letterboxd, IMDb, MDBList, WeTrakr, Serializd, CSV & JSON)",
+        "12-Month Past & Upcoming Release Calendars",
         "Custom Notifications",
         "Home Screen Widgets",
         "Curated Custom Lists",
@@ -88,7 +89,15 @@
           "name": "How can I share a list, and what are List Snapshots?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can share any watchlist, default list, or custom list (requires Scaena Pro) as an interactive web link directly from Scaena. Whenever you share, Scaena creates an immutable snapshot saved under Settings → List Snapshots with title, counts, and artwork previews. You can re-copy links anytime or instantly revoke web access using Apple CloudKit."
+            "text": "You can share any watchlist, default list, or personal custom list as an interactive web link directly from Scaena. Whenever you share, Scaena creates an immutable snapshot saved under Settings → List Snapshots with title, counts, and artwork previews. You can re-copy links anytime or instantly revoke web access using Apple CloudKit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I import my watchlist from Trakt, Letterboxd, IMDb, or other trackers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Scaena supports importing from Scaena, Simkl, Trakt, Letterboxd, IMDb, MDBList, WeTrakr, Serializd, and Generic CSV with auto-detection, resumable background imports, an unmatched title resolver, and automatic pre-restore safety snapshots with one-tap rollback. You can also export full JSON backups or Summary and Detailed CSV files anytime."
           }
         },
         {
@@ -1329,7 +1338,7 @@
                         <ul class="feature-bullets">
                             <li>
                                 <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
-                                <span>Monthly release calendar with color-coded episode drops</span>
+                                <span>Upcoming schedules plus a 12-month Past Calendar archive with color-coded episode drops</span>
                             </li>
                             <li>
                                 <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
@@ -1434,7 +1443,7 @@
                 <div class="feature-row" id="feature-lists">
                     <div class="feature-text">
                         <span class="feature-tag">Lists</span>
-                        <h3>Scaena Lists &amp; Simkl Custom Lists <span class="pro-badge">✦ Pro</span></h3>
+                        <h3>Scaena Lists &amp; Simkl Custom Lists</h3>
                         <p>Build personal Scaena Lists synced via iCloud for themed marathons and favorites, or connect Simkl for 2-way Simkl Custom Lists (Beta)—complete with web snapshot sharing.</p>
                         <ul class="feature-bullets">
                             <li>
@@ -1443,7 +1452,7 @@
                             </li>
                             <li>
                                 <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
-                                <span>2-way Simkl Custom Lists (Beta) with favorites, private notes, tags, and collaborators</span>
+                                <span>2-way Simkl Custom Lists (Beta) with favorites, private notes, tags, and collaborators <span class="pro-badge">✦ Pro</span></span>
                             </li>
                             <li>
                                 <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
@@ -1494,7 +1503,7 @@
                         <ul class="feature-bullets">
                             <li>
                                 <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
-                                <span>Multiple light and dark theme palettes paired with a custom accent color picker</span>
+                                <span>Curated theme palettes plus custom background, card, and accent colors with live WCAG contrast guardrails</span>
                             </li>
                             <li>
                                 <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg>
@@ -1665,6 +1674,18 @@
 
                 <div class="feature-card">
                     <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-mint);" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                    </div>
+                    <h3>Import, Export &amp; Backup</h3>
+                    <p>Move your library freely. Import from Trakt, Letterboxd, IMDb, MDBList, WeTrakr, Serializd, Simkl, or CSV/JSON with resumable background progress and pre-restore safety snapshots—or export full JSON backups and spreadsheets anytime.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
                         <!-- square.grid.2x2 -->
                         <span class="sf-icon sf-icon-widgets"></span>
                     </div>
@@ -1678,7 +1699,7 @@
                         <span class="sf-icon sf-icon-stats"></span>
                     </div>
                     <h3>Watch Stats &amp; Insights <span class="pro-badge">✦ Pro</span></h3>
-                    <p>View episode &amp; movie totals and TV, movie, and anime media breakdowns (Free). Upgrade to Pro for a 365-day activity heatmap, watch streaks, library health, weekday rhythm, rating charts, decades, top networks, Hall of Fame, and Simkl watch-time metrics.</p>
+                    <p>View episode &amp; movie totals, media breakdowns, and a shareable overview PNG card (Free). Upgrade to Pro for a 365-day activity heatmap, watch streaks, library health, weekday rhythm, rating charts, decades, top networks, Hall of Fame, Simkl watch-time metrics, and shareable Pro insight cards.</p>
                 </div>
 
                 <div class="feature-card">
@@ -1740,6 +1761,11 @@
                                 </tr>
                                 <tr style="border-bottom: 1px solid rgba(43,54,68,0.5);">
                                     <td style="padding: 13px 16px; font-weight: 500;">List Snapshots &amp; Web Sharing</td>
+                                    <td style="padding: 13px 16px; text-align: center; color: var(--accent-mint); font-size: 18px;">✓</td>
+                                    <td style="padding: 13px 16px; text-align: center; color: var(--accent-mint); font-size: 18px;">✓</td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid rgba(43,54,68,0.5);">
+                                    <td style="padding: 13px 16px; font-weight: 500;">Import, Export &amp; Backup (CSV/JSON)</td>
                                     <td style="padding: 13px 16px; text-align: center; color: var(--accent-mint); font-size: 18px;">✓</td>
                                     <td style="padding: 13px 16px; text-align: center; color: var(--accent-mint); font-size: 18px;">✓</td>
                                 </tr>
@@ -1865,12 +1891,23 @@
 
                 <div class="doc-section">
                     <h2>How can I share a list, and what are List Snapshots?</h2>
-                    <p>You can share any watchlist (Full, Aired/Released, or Upcoming), default status list (Watching, Plan to Watch, Completed, On Hold, Dropped), or personal Custom List (requires Scaena Pro) directly from Scaena:</p>
+                    <p>You can share any watchlist (Full, Aired/Released, or Upcoming), default status list (Watching, Plan to Watch, Completed, On Hold, Dropped), or personal Scaena Custom List directly from Scaena:</p>
                     <ul>
-                        <li><strong>One-Tap Web Sharing:</strong> Tap the Share button at the top of any watchlist, default list, or custom list view to generate a secure, interactive web link (<code>caldwellappsco.com/list/...</code>). Anyone opening the link can view your list in any browser on desktop or mobile, search and filter items, or tap <strong>Open in Scaena</strong> to import the entire list into their own app. <em>(Note: Sharing personal Custom Lists requires Scaena Pro, as custom list creation is a Pro feature).</em></li>
+                        <li><strong>One-Tap Web Sharing:</strong> Tap the Share button at the top of any watchlist, default list, or custom list view to generate a secure, interactive web link (<code>caldwellappsco.com/list/...</code>). Anyone opening the link can view your list in any browser on desktop or mobile, search and filter items, or tap <strong>Open in Scaena</strong> to import the entire list into their own app.</li>
                         <li><strong>Immutable List Snapshots:</strong> Whenever you share a list, Scaena saves an immutable snapshot captured at that exact moment in time under <strong>Settings &rarr; List Snapshots</strong>. The snapshot records the title, filter criteria, item count, preview artwork, and full compressed payload.</li>
                         <li><strong>CloudKit Link Revocation:</strong> You retain complete control over your shared links. If you ever want to unpublish a shared list, simply open the snapshot in Settings and tap <strong>Revoke Share</strong>. Scaena immediately registers the revocation in Apple's CloudKit Public Database, blocking web viewers from viewing the contents. You can un-revoke it at any time to restore access.</li>
                         <li><strong>Search, Filter &amp; Trash Recovery:</strong> Filter and sort your saved snapshots by category or media type, copy links anytime without re-exporting, and restore accidentally deleted snapshots from <strong>Recently Deleted</strong> within 30 days.</li>
+                    </ul>
+                </div>
+
+                <div class="doc-section">
+                    <h2>Can I import my watchlist from Trakt, Letterboxd, IMDb, or other trackers?</h2>
+                    <p>Yes! Under <strong>Settings &rarr; Data &amp; Backup</strong>, Scaena provides full data portability for both Free and Pro users:</p>
+                    <ul>
+                        <li><strong>Multi-Tracker Import:</strong> Import directly from Scaena, Simkl, Trakt, Letterboxd, IMDb, MDBList, WeTrakr, Serializd, or Generic CSV with automatic source detection, resumable background progress, Import History, and a manual resolver for unmatched titles.</li>
+                        <li><strong>Full JSON &amp; CSV Backups:</strong> Export complete JSON backups (watchlist, watched episodes, rewatch sessions, custom lists, and settings) or Summary &amp; Detailed CSV spreadsheets with standard IMDb, TMDB, TVDB, and Simkl IDs.</li>
+                        <li><strong>Pre-Restore Safety Snapshots:</strong> Before restoring or importing over your library, Scaena captures an automatic safety snapshot with one-tap rollback so you can recover cleanly anytime.</li>
+                        <li><strong>Simkl Batch Upload (Pro):</strong> Connected Scaena Pro + Simkl accounts can automatically upload imported third-party libraries to Simkl in fast 50-item batches.</li>
                     </ul>
                 </div>
                 
@@ -1881,6 +1918,7 @@
                         <li><strong>2-Way Synchronization:</strong> Background syncing for watch history, episode progress, ratings, and status lists (Watching, Plan to Watch, Completed, On Hold, Dropped).</li>
                         <li><strong>Modern AUTH V2:</strong> Secure authentication using Simkl's modern OAuth with PKCE and automatic token refresh.</li>
                         <li><strong>Multi-Session Rewatch Tracking:</strong> Full support for Simkl's rewatch engine, allowing you to log multiple rewatch cycles per title without overwriting original watch dates.</li>
+                        <li><strong>Personal Memos &amp; Editable Dates:</strong> Sync private per-title memos (<em>My Memo</em>) and edit watched or added-on dates—including unknown watch dates—directly with Simkl.</li>
                         <li><strong>Simkl Custom Lists (Beta):</strong> Full 2-way read/write for Simkl custom lists (Simkl Pro/VIP)—create, edit, delete, favorite, sort by custom position, add private notes and tags, manage collaborators, and convert local iCloud lists to Simkl.</li>
                         <li><strong>Explore &amp; Trending Feeds:</strong> Live trending TV shows and movies sourced directly from Simkl, filterable by Today, This Week, This Month, In Theaters, and Certification.</li>
                         <li><strong>Personalized Recommendations:</strong> Access personalized title recommendations tailored to your Simkl watch history (for Simkl Pro/VIP members).</li>
@@ -1914,7 +1952,7 @@
 
                 <div class="doc-section">
                     <h2>How do I change the App Icon or visual theme?</h2>
-                    <p>Navigate to Settings &rarr; Appearance. Scaena Pro unlocks alternate App Icons (System, Light, and Dark), 9 curated visual themes (such as Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, and Plum), custom accent color pickers, and high-density Compact Cards layouts.</p>
+                    <p>Navigate to Settings &rarr; Appearance. Scaena Pro unlocks alternate App Icons (System, Light, and Dark), 9 curated visual themes (such as Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, and Plum), custom background, card, and accent color pickers with live WCAG contrast guardrails, and high-density Compact Cards layouts.</p>
                 </div>
                 
                 <div class="doc-section">
