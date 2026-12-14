@@ -9,7 +9,7 @@ Scaena (pronounced SEE-nuh) is a modern Swift app for iOS and iPadOS. Track your
 ## Key Features
 
 ### 🔌 Seamless Simkl Integration & AUTH V2 (Pro)
-Scaena connects directly with your Simkl account using modern Simkl AUTH V2 (OAuth with PKCE) to automatically import and synchronize your entire watch history, watchlist progress, ratings, personal memos (**My Memo**), and editable watched/added-on dates (including unknown watch dates). Linking your Simkl account enables real-time synchronization so your progress updates are preserved across all your devices and services.
+Scaena connects directly with your Simkl account using modern Simkl AUTH V2 (OAuth with PKCE) to automatically import and synchronize your entire watch history, watchlist progress, ratings, personal memos (**My Memo**), editable watched/added-on dates (including unknown watch dates), and anime title language preference (English, Romaji, or Native). Linking your Simkl account enables real-time synchronization so your progress updates are preserved across all your devices and services.
 > **Note:** Simkl plans to deprecate legacy AUTH V1 around April 2027. Scaena supports seamless in-app migration to AUTH V2 via Settings → Simkl Account.
 
 ### 🔁 Simkl Rewatch Tracking (Pro)
@@ -60,9 +60,9 @@ Never miss an episode release again:
 - **Pro**: Set **Custom Notifications** directly on any show, movie, or anime sheet with custom day offsets (-7 to +3 days) and specific alert times overriding central defaults.
 
 ### 🛡️ Native Spoiler Protection
-Protect yourself from plot details before you watch. Included for all users on both Free and Pro tiers. When enabled, Scaena:
+Protect yourself from plot details before you watch, with separate toggles for TV Shows and Anime. Included for all users on both Free and Pro tiers. When enabled, Scaena:
 - Replaces episode-specific thumbnails with season cover art.
-- Completely hides episode synopses behind an interactive reveal banner until you mark the episode as watched.
+- Completely hides unwatched episode synopses behind an interactive tap-to-reveal banner until you mark the episode as watched or complete the show.
 
 ### 🎨 Custom Layouts and Theming (Pro)
 Tailor Scaena to match your personal style. Scaena Pro unlocks premium visual themes (Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, and Plum alongside Free System, Charcoal Green, Light, and Dark themes), custom background, card, and accent color pickers with live WCAG contrast guardrails, and customizable layout presets (Standard Cards and high-density Compact Cards).
@@ -94,7 +94,7 @@ Unlock the full power of Scaena with **Scaena Pro**:
 5. **Simkl Rewatch Tracking**: Track multiple isolated rewatch sessions per title without losing or overwriting your original watch history.
 6. **Home Screen Widgets**: Access your Watchlist, Calendar, and Custom Lists directly from your iOS and iPadOS Home Screen.
 7. **Custom Themes, Backgrounds & Accent Colors**: Unlock 5 premium color schemes (Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, Plum) plus custom background, card, and accent color pickers with WCAG contrast guardrails.
-8. **Custom App Icons**: Personalize your home screen with custom System, Light, Dark, and accent app icons.
+8. **Custom App Icons**: Personalize your Home Screen with 11 custom app icons (Light, Dark, Blackout, Neon, Red Blue, Green Purple, and Vaporwave), alongside the default System icon.
 9. **Detail Module Reordering**: Customize and drag to reorder detail sheet sections for TV show, movie, and anime detail views.
 
 ---
