@@ -12,8 +12,8 @@ Scaena (pronounced SEE-nuh) is a modern Swift app for iOS and iPadOS. Track your
 Scaena connects directly with your Simkl account using modern Simkl AUTH V2 (OAuth with PKCE) to automatically import and synchronize your entire watch history, watchlist progress, ratings, personal memos (**My Memo**), editable watched/added-on dates (including unknown watch dates), and anime title language preference (English, Romaji, or Native). Linking your Simkl account enables real-time synchronization so your progress updates are preserved across all your devices and services.
 > **Note:** Simkl plans to deprecate legacy AUTH V1 around April 2027. Scaena supports seamless in-app migration to AUTH V2 via Settings → Simkl Account.
 
-### 🔁 Simkl Rewatch Tracking (Pro)
-Track multiple rewatches for your favorite TV shows, movies, and anime without losing or overwriting your original watch history. Scaena manages isolated rewatch sessions, tracks rewatch progress per session, and syncs seamlessly with Simkl Pro & VIP accounts.
+### 🔁 Rewatch Tracking (Pro)
+Track multiple rewatches for your favorite TV shows, movies, and anime without losing or overwriting your original watch history. Scaena Pro manages isolated rewatch sessions locally via iCloud (no Simkl subscription required) or syncs seamlessly with Simkl Pro & VIP accounts, with automatic migration if you upgrade or connect later.
 
 ### 📊 Watch Stats & Insights (Free & Pro)
 Gain deep clarity into your watching habits and entertainment library:
@@ -41,7 +41,7 @@ Move or back up your entire library anytime under **Settings → Data & Backup**
 - **Simkl Batch Upload (Pro)**: Connected Scaena Pro + Simkl accounts can automatically upload imported third-party libraries to Simkl in 50-item batches.
 
 ### 📺 Smart Watchlist Tracking
-Organize all your television series, movies, and anime in unified lists. Keep track of what season and episode you're currently on, group by network with collapsible sections and custom Network Order (Most Shows, Most Episodes, Name A–Z), rate your favorite media, and manage what to watch next.
+Organize all your television series, movies, and anime in unified lists. Keep track of what season and episode you're currently on, inspect per-episode IMDb ratings and Simkl community user stats on title detail pages, exclude titles from chosen custom lists, group by network with collapsible sections and custom Network Order (Most Shows, Most Episodes, Name A–Z), rate your favorite media, and manage what to watch next.
 
 ### 🧭 Explore & Discover Trending
 Find new favorites instantly. Browse live lists of trending TV shows and movies directly from Simkl, filterable by Today, This Week, This Month, In Theaters, and Certification.
@@ -91,7 +91,7 @@ Unlock the full power of Scaena with **Scaena Pro**:
 2. **Watch Stats & Insights**: Unlock 365-day activity heatmaps, viewing streaks, library health audits, weekday rhythms, rating distributions, decades, top networks, Hall of Fame, and Simkl watch-time metrics.
 3. **Custom Notifications**: Set per-title alert times and custom day offsets (-7 to +3 days) for TV shows, movies, and anime.
 4. **Automatic Simkl Synchronization & Custom Lists**: Instant, continuous synchronization of watch history, ratings, personal memos, editable dates, rewatch progress, batch upload for third-party imports, and 2-way Simkl custom lists (Beta, requires Simkl Pro/VIP) across all devices.
-5. **Simkl Rewatch Tracking**: Track multiple isolated rewatch sessions per title without losing or overwriting your original watch history.
+5. **Rewatch Tracking (iCloud & Simkl PRO/VIP)**: Track multiple isolated rewatch sessions per title locally via iCloud or synced with Simkl Pro & VIP without losing or overwriting your original watch history.
 6. **Home Screen Widgets**: Access your Watchlist, Calendar, and Custom Lists directly from your iOS and iPadOS Home Screen.
 7. **Custom Themes, Backgrounds & Accent Colors**: Unlock 5 premium color schemes (Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, Plum) plus custom background, card, and accent color pickers with WCAG contrast guardrails.
 8. **Custom App Icons**: Personalize your Home Screen with 11 custom app icons (Light, Dark, Blackout, Neon, Red Blue, Green Purple, and Vaporwave), alongside the default System icon.
