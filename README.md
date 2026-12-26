@@ -20,9 +20,15 @@ Gain deep clarity into your watching habits and entertainment library:
 - **Free**: Inspect total episodes watched, movies completed, TV/movie/anime media proportions, your glanceable summary metrics card right on the Home tab, and a shareable **Overview** PNG stats card.
 - **Pro**: Unlock comprehensive analytics including a 365-day watch activity heatmap, viewing streaks, library health and backlog audits, weekday rhythm charts, rating distribution histograms, decade and era timelines, top TV network breakdowns, Hall of Fame podiums, Simkl minute-by-minute lifetime watch time with unreleased backlog calculations, and shareable PNG cards for every Pro insight.
 
-### 📑 Custom Lists (Free & Simkl Beta)
-Organize your cinema and television experience your way with Custom Lists:
+### 📈 Ratings Arc (Free & Pro)
+Visualize episode quality across every season of a TV show or anime right from its detail page:
+- **Free**: View a glanceable season-by-season episode rating trend card with series average, peak, and low highlights.
+- **Pro**: Unlock the full episode-by-episode ratings breakdown with season range charts, expandable episode lists, and watched episode indicators.
+
+### 📑 Custom Lists & Franchises (Free & Simkl Beta)
+Organize your cinema and television experience your way with Custom Lists and Franchise collections:
 - **Scaena Custom Lists (Free)**: Create, curate, and reorder personal custom lists for any theme, marathon, or mood with seamless iCloud synchronization across your Apple devices.
+- **Franchises & Open on Simkl (Free)**: Browse related franchise collections directly on TV show, movie, and anime detail pages, tap any franchise to explore its full list inside Scaena, and jump directly to Simkl custom lists or franchise lists on the web via **Open on Simkl** to like or follow them.
 - **Simkl Custom Lists (Beta, Pro)**: Full 2-way Simkl custom list sync—create, edit, delete, favorite, reorder (`user_position`), add private notes and tags, manage collaborators, and convert local iCloud lists to Simkl (requires Scaena Pro and an active Simkl Pro or VIP subscription).
 
 ### 📸 List Snapshots & Web Sharing (Free)
@@ -63,6 +69,7 @@ Never miss an episode release again:
 Protect yourself from plot details before you watch, with separate toggles for TV Shows and Anime. Included for all users on both Free and Pro tiers. When enabled, Scaena:
 - Replaces episode-specific thumbnails with season cover art.
 - Completely hides unwatched episode synopses behind an interactive tap-to-reveal banner until you mark the episode as watched or complete the show.
+- Hides Low and Peak episode numbers on Ratings Arc cards and season breakdowns.
 
 ### 🎨 Custom Layouts and Theming (Pro)
 Tailor Scaena to match your personal style. Scaena Pro unlocks premium visual themes (Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, and Plum alongside Free System, Charcoal Green, Light, and Dark themes), custom background, card, and accent color pickers with live WCAG contrast guardrails, and customizable layout presets (Standard Cards and high-density Compact Cards).
@@ -95,7 +102,8 @@ Unlock the full power of Scaena with **Scaena Pro**:
 6. **Home Screen Widgets**: Access your Watchlist, Calendar, and Custom Lists directly from your iOS and iPadOS Home Screen.
 7. **Custom Themes, Backgrounds & Accent Colors**: Unlock 5 premium color schemes (Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, Plum) plus custom background, card, and accent color pickers with WCAG contrast guardrails.
 8. **Custom App Icons**: Personalize your Home Screen with 11 custom app icons (Light, Dark, Blackout, Neon, Red Blue, Green Purple, and Vaporwave), alongside the default System icon.
-9. **Detail Module Reordering**: Customize and drag to reorder detail sheet sections for TV show, movie, and anime detail views.
+9. **Ratings Arc Full Breakdown**: Dive into full episode-by-episode ratings breakdowns with season range charts and watched episode indicators on TV show and anime detail pages.
+10. **Customizable Detail Page Sections**: Toggle optional sections on or off and drag to reorder how sections appear on TV show, movie, and anime detail pages.
 
 ---
 

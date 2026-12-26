@@ -48,6 +48,8 @@
         "Simkl 2-Way Synchronization (AUTH V2)",
         "Multi-Session Rewatch Tracking (iCloud & Simkl PRO/VIP)",
         "Watch Stats & Insights (Activity Heatmap, Streaks & Hall of Fame)",
+        "Episode Ratings Arc (Season Trends & Pro Episode Breakdown)",
+        "Franchise Collections & Native List Viewer",
         "Interactive List Snapshots & Web Sharing",
         "Data Import, Export & Backup (Trakt, Letterboxd, IMDb, MDBList, WeTrakr, Serializd, CSV & JSON)",
         "12-Month Past & Upcoming Release Calendars",
@@ -113,7 +115,7 @@
           "name": "How does Scaena avoid TV show episode spoilers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Scaena features native spoiler protection controls. When enabled, episode descriptions are hidden behind a spoiler alert, and specific episode thumbnails are replaced with general season posters until you mark the episode as watched."
+            "text": "Scaena features native spoiler protection controls. When enabled, episode descriptions are hidden behind a spoiler alert, specific episode thumbnails are replaced with general season posters until you mark the episode as watched, and Low/Peak episode numbers are hidden in Ratings Arc."
           }
         },
         {
@@ -1615,7 +1617,7 @@
                         <span class="sf-icon sf-icon-spoiler"></span>
                     </div>
                     <h3>Native Spoiler Protection</h3>
-                    <p>Hide episode synopses behind interactive spoiler cards and swap specific thumbnails with season covers until you mark them watched.</p>
+                    <p>Hide episode synopses behind interactive spoiler cards, swap specific thumbnails with season covers until you mark them watched, and hide Low/Peak episode numbers in Ratings Arc.</p>
                 </div>
                 
                 <div class="feature-card">
@@ -1659,8 +1661,8 @@
                         <!-- list.bullet.rectangle -->
                         <span class="sf-icon sf-icon-custom_lists"></span>
                     </div>
-                    <h3>Custom Lists</h3>
-                    <p>Create, curate, and organize personal custom lists for movies, shows, and anime with iCloud sync (Free), and exclude any custom list from your Watchlist filters. Connect your Simkl account (Scaena Pro + Simkl Pro/VIP) for 2-way Simkl custom lists (Beta)—create, edit, favorite, tag, add private notes, manage collaborators, and convert local lists to Simkl.</p>
+                    <h3>Custom Lists &amp; Franchises</h3>
+                    <p>Create, curate, and organize personal custom lists for movies, shows, and anime with iCloud sync (Free), exclude any custom list from Watchlist filters, browse related franchise collections natively on detail pages, and jump to Simkl lists via Open on Simkl. Connect your Simkl account (Scaena Pro + Simkl Pro/VIP) for 2-way Simkl custom lists (Beta)—create, edit, favorite, tag, add private notes, manage collaborators, and convert local lists to Simkl.</p>
                 </div>
 
                 <div class="feature-card">
@@ -1700,6 +1702,18 @@
                     </div>
                     <h3>Watch Stats &amp; Insights <span class="pro-badge">✦ Pro</span></h3>
                     <p>View episode &amp; movie totals, media breakdowns, and a shareable overview PNG card (Free). Upgrade to Pro for a 365-day activity heatmap, watch streaks, library health, weekday rhythm, rating charts, decades, top networks, Hall of Fame, Simkl watch-time metrics, and shareable Pro insight cards.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-mint);" aria-hidden="true">
+                            <line x1="18" y1="20" x2="18" y2="10"></line>
+                            <line x1="12" y1="20" x2="12" y2="4"></line>
+                            <line x1="6" y1="20" x2="6" y2="14"></line>
+                        </svg>
+                    </div>
+                    <h3>Ratings Arc <span class="pro-badge">✦ Pro</span></h3>
+                    <p>See season-by-season episode rating trends at a glance on TV show and anime detail pages (Free). Upgrade to Pro for the full episode-by-episode ratings breakdown with season range charts and watched episode indicators.</p>
                 </div>
 
                 <div class="feature-card">
@@ -1790,9 +1804,9 @@
                                     <td style="padding: 13px 16px; text-align: center; color: var(--accent-mint); font-size: 18px;">✓</td>
                                 </tr>
                                 <tr style="border-bottom: 1px solid rgba(43,54,68,0.5);">
-                                    <td style="padding: 13px 16px; font-weight: 500;">Detail Module Reordering</td>
+                                    <td style="padding: 13px 16px; font-weight: 500;">Customizable Detail Page Sections</td>
                                     <td style="padding: 13px 16px; text-align: center; color: var(--text-muted); opacity: 0.4; font-size: 18px;">✕</td>
-                                    <td style="padding: 13px 16px; text-align: center; color: var(--accent-mint); font-size: 18px;">✓</td>
+                                    <td style="padding: 13px 16px; text-align: center;"><span style="background: rgba(0,255,136,0.1); color: var(--accent-mint); border-radius: 6px; padding: 2px 10px; font-size: 12px; font-weight: 600;">Toggle &amp; Reorder</span></td>
                                 </tr>
                                 <tr style="border-bottom: 1px solid rgba(43,54,68,0.5);">
                                     <td style="padding: 13px 16px; font-weight: 500;">Premium Themes</td>
@@ -1833,6 +1847,11 @@
                                     <td style="padding: 13px 16px; font-weight: 500;">Watch Stats &amp; Insights</td>
                                     <td style="padding: 13px 16px; text-align: center; color: var(--text-muted);"><span style="background: rgba(139,155,180,0.12); border-radius: 6px; padding: 2px 10px; font-size: 12px; font-weight: 600;">Totals &amp; Media Breakdown</span></td>
                                     <td style="padding: 13px 16px; text-align: center;"><span style="background: rgba(0,255,136,0.1); color: var(--accent-mint); border-radius: 6px; padding: 2px 10px; font-size: 12px; font-weight: 600;">Heatmap, Streaks &amp; Full Insights</span></td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid rgba(43,54,68,0.5);">
+                                    <td style="padding: 13px 16px; font-weight: 500;">Ratings Arc</td>
+                                    <td style="padding: 13px 16px; text-align: center; color: var(--text-muted);"><span style="background: rgba(139,155,180,0.12); border-radius: 6px; padding: 2px 10px; font-size: 12px; font-weight: 600;">Season Summary Card</span></td>
+                                    <td style="padding: 13px 16px; text-align: center;"><span style="background: rgba(0,255,136,0.1); color: var(--accent-mint); border-radius: 6px; padding: 2px 10px; font-size: 12px; font-weight: 600;">Full Episode Breakdown</span></td>
                                 </tr>
                                 <tr style="border-bottom: 1px solid rgba(43,54,68,0.5);">
                                     <td style="padding: 13px 16px; font-weight: 500;">Spoiler Protection</td>
@@ -1886,7 +1905,7 @@
                 
                 <div class="doc-section">
                     <h2>How does Scaena avoid TV show episode spoilers?</h2>
-                    <p>Scaena features native "Hide Episode Spoilers" and "Hide Anime Spoilers" toggles. When enabled, unwatched episode descriptions are hidden behind a tap-to-reveal spoiler warning, and specific episode thumbnails are replaced with season cover art until you mark the episode as watched or complete the show.</p>
+                    <p>Scaena features native "Hide Episode Spoilers" and "Hide Anime Spoilers" toggles. When enabled, unwatched episode descriptions are hidden behind a tap-to-reveal spoiler warning, specific episode thumbnails are replaced with season cover art until you mark the episode as watched or complete the show, and Low/Peak episode numbers are hidden in Ratings Arc.</p>
                 </div>
 
                 <div class="doc-section">
