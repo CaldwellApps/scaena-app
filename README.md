@@ -46,8 +46,8 @@ Move or back up your entire library anytime under **Settings → Data & Backup**
 - **Pre-Restore Safety Snapshots**: Automatic pre-restore safety snapshots with one-tap rollback protect your library before any restore or bulk import.
 - **Simkl Batch Upload (Pro)**: Connected Scaena Pro + Simkl accounts can automatically upload imported third-party libraries to Simkl in 50-item batches.
 
-### 📺 Smart Watchlist Tracking
-Organize all your television series, movies, and anime in unified lists. Keep track of what season and episode you're currently on, inspect per-episode IMDb ratings and Simkl community user stats on title detail pages, exclude titles from chosen custom lists, group by network with collapsible sections and custom Network Order (Most Shows, Most Episodes, Name A–Z), rate your favorite media, and manage what to watch next.
+### 📺 Smart Watchlist Tracking & Home Premieres
+Organize all your television series, movies, and anime in unified lists. Track **Aired Remaining** episode counts and **Watchlist Time Remaining** estimates (backed by Simkl and TVDB episode runtimes), follow upcoming and freshly debuted releases in the **Premieres** Home module, inspect per-episode IMDb ratings and Simkl community user stats on title detail pages, exclude titles from chosen custom lists, group by network with collapsible sections and custom Network Order (Most Shows, Most Episodes, Name A–Z), rate your favorite media, and manage what to watch next.
 
 ### 🧭 Explore & Discover Trending
 Find new favorites instantly. Browse live lists of trending TV shows and movies directly from Simkl, filterable by Today, This Week, This Month, In Theaters, and Certification.
@@ -72,7 +72,7 @@ Protect yourself from plot details before you watch, with separate toggles for T
 - Hides Low and Peak episode numbers on Ratings Arc cards and season breakdowns.
 
 ### 🎨 Custom Layouts and Theming (Pro)
-Tailor Scaena to match your personal style. Scaena Pro unlocks premium visual themes (Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, and Plum alongside Free System, Charcoal Green, Light, and Dark themes), custom background, card, and accent color pickers with live WCAG contrast guardrails, and customizable layout presets (Standard Cards and high-density Compact Cards).
+Tailor Scaena to match your personal style. Scaena Pro unlocks premium visual themes (Dark Grey, Dark Blue, Arctic Night, Dark Cocoa, and Plum alongside Free System, Charcoal Green, Light, and Dark themes), custom background, card, and accent color pickers with live WCAG contrast guardrails, and Pro watchlist layouts (**Compact Cards**, **Glass Cards**, **Glass Compact Cards**, **Poster Grid**, and **Minimal List**, alongside Free **Standard Cards**).
 
 ### 📱 Home Screen Widgets (Pro) & iOS 18 Controls (Free)
 Keep your watchlist progress and airing schedules right on your home screen. Scaena Pro supports customizable Home Screen widgets in Small, Medium, and Large sizes, alongside free iOS 18 Control Center & Lock Screen quick-launch buttons:
@@ -104,6 +104,7 @@ Unlock the full power of Scaena with **Scaena Pro**:
 8. **Custom App Icons**: Personalize your Home Screen with 11 custom app icons (Light, Dark, Blackout, Neon, Red Blue, Green Purple, and Vaporwave), alongside the default System icon.
 9. **Ratings Arc Full Breakdown**: Dive into full episode-by-episode ratings breakdowns with season range charts and watched episode indicators on TV show and anime detail pages.
 10. **Customizable Detail Page Sections**: Toggle optional sections on or off and drag to reorder how sections appear on TV show, movie, and anime detail pages.
+11. **Pro Watchlist Layouts**: Switch between **Compact Cards**, **Glass Cards**, **Glass Compact Cards**, **Poster Grid**, and **Minimal List** alongside Free Standard Cards.
 
 ---
 
